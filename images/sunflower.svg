@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #8f6552;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #fff;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        fill: #ecc656;
+      }
+    </style>
+  </defs>
+  <circle class="cls-1" cx="118.75" cy="94.33" r="16.25"/>
+  <ellipse class="cls-2" cx="118.75" cy="52.94" rx="5.71" ry="25.14"/>
+  <ellipse class="cls-2" cx="105.95" cy="54.96" rx="5.71" ry="25.14" transform="translate(-11.8 35.43) rotate(-18)"/>
+  <ellipse class="cls-2" cx="94.41" cy="60.84" rx="5.71" ry="25.14" transform="translate(-17.73 67.11) rotate(-36)"/>
+  <ellipse class="cls-2" cx="85.26" cy="70" rx="5.71" ry="25.14" transform="translate(-21.49 97.83) rotate(-54)"/>
+  <ellipse class="cls-2" cx="79.38" cy="81.54" rx="5.71" ry="25.14" transform="translate(-22.7 131.83) rotate(-72)"/>
+  <ellipse class="cls-2" cx="77.35" cy="94.33" rx="25.14" ry="5.71"/>
+  <ellipse class="cls-2" cx="79.38" cy="107.13" rx="25.14" ry="5.71" transform="translate(-29.22 29.77) rotate(-18)"/>
+  <ellipse class="cls-2" cx="85.26" cy="118.67" rx="25.14" ry="5.71" transform="translate(-53.47 72.77) rotate(-36)"/>
+  <ellipse class="cls-2" cx="94.41" cy="127.82" rx="25.14" ry="5.71" transform="translate(-64.49 129.07) rotate(-54)"/>
+  <ellipse class="cls-2" cx="105.95" cy="133.7" rx="25.14" ry="5.71" transform="translate(-53.95 193.16) rotate(-72)"/>
+  <ellipse class="cls-2" cx="118.75" cy="135.73" rx="5.71" ry="25.14"/>
+  <ellipse class="cls-2" cx="131.54" cy="133.7" rx="5.71" ry="25.14" transform="translate(-34.88 47.19) rotate(-18)"/>
+  <ellipse class="cls-2" cx="143.08" cy="127.82" rx="5.71" ry="25.14" transform="translate(-47.81 108.51) rotate(-36)"/>
+  <ellipse class="cls-2" cx="152.24" cy="118.67" rx="5.71" ry="25.14" transform="translate(-33.25 172.08) rotate(-54)"/>
+  <ellipse class="cls-2" cx="158.12" cy="107.13" rx="5.71" ry="25.14" transform="translate(7.37 224.4) rotate(-72)"/>
+  <ellipse class="cls-2" cx="160.14" cy="94.33" rx="25.14" ry="5.71"/>
+  <ellipse class="cls-2" cx="158.12" cy="81.54" rx="25.14" ry="5.71" transform="translate(-17.46 52.85) rotate(-18)"/>
+  <ellipse class="cls-2" cx="152.24" cy="70" rx="25.14" ry="5.71" transform="translate(-12.07 102.85) rotate(-36)"/>
+  <ellipse class="cls-2" cx="143.08" cy="60.84" rx="25.14" ry="5.71" transform="translate(9.76 140.83) rotate(-54)"/>
+  <ellipse class="cls-2" cx="131.54" cy="54.96" rx="25.14" ry="5.71" transform="translate(38.62 163.08) rotate(-72)"/>
+</svg>
